@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop – Cute Mini Gown Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #fffafc;
+      color: #333;
+    }
+
+    header {
+      background-color: #f363ab;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    
+
+    header h1 {
+      font-size: 2rem;
+      color: #fff;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .product {
+      background-color: #fab7d8;
+      border-radius: 1rem;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+
+    .product:hover {
+      transform: scale(1.02);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .product h3 {
+      color: #d36c92;
+      margin-bottom: 0.5rem;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #c94f7c;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+ background-color: #f363ab;
+      color: #fff;
+      padding: 0.5rem 1.2rem;
+      border: none;
+      border-radius: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #fa65c8;
+    }
+
+    .footer {
+      background-color: #fdade9;
+      text-align: center;
+      padding: 2rem;
+      font-size: 1.5rem;
+      color: #080606;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Our Shop</h1>
+    <nav>
+      <a href="hm.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="product-grid">
+      <div class="product">
+        <img src="pink lace dress.jpg" alt="Pink Lace Gown">
+        <h3>Pink Lace Gown</h3>
+        <p class="price">$45.99</p>
+        <button class="btn">Buy Now</button>
+      </div>
+
+      <div class="product">
+        <img src="blue.jpg" alt="Pastel Blue Dress">
+        <h3>Pastel Blue Dress</h3>
+        <p class="price">$49.99</p>
+        <button class="btn">Buy Now</button>
+      </div>
+
+      <div class="product">
+        <img src="images/floral-mini.jpg" alt="Floral Mini Gown">
+        <h3>Floral Mini Gown</h3>
+        <p class="price">$39.99</p>
+        <button class="btn">Buy Now</button>
+      </div>
+
+      <div class="product">
+        <img src="images/Mint Green Mini Gown.jpg" alt="Mint Green Mini Gown">
+        <h3>Mint Green Mini Gown</h3>
+        <p class="price">$44.99</p>
+        <button class="btn">Buy Now</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 Cute Mini Gown Store. All rights reserved.
+  </div>
+
+</body>
+</html>
